@@ -1,0 +1,15 @@
+{
+  "name": "two-tier-attention-queue",
+  "description": "Defensive publication: a two-tier attention queue with an exactly-once triage invariant for burst-resilient, cost-bounded LLM agents.",
+  "topics": [
+    "defensive-publication",
+    "prior-art",
+    "ai-agents",
+    "llm",
+    "queueing",
+    "amortized-triage",
+    "workload-management"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

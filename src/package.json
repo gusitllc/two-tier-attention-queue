@@ -1,0 +1,11 @@
+{
+  "name": "two-tier-attention-queue-reference",
+  "version": "1.0.0",
+  "description": "Clean-room illustrative reference implementation of a two-tier attention queue with amortized (exactly-once) triage.",
+  "type": "commonjs",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "scripts": {
+    "demo": "node example.js"
+  }
+}

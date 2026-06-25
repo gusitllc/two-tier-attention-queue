@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Two-Tier Attention Queue with Amortized Triage"
+abstract: >-
+  A technical defensive publication describing a two-tier attention queue for
+  LLM-backed agents: a bounded in-memory hot tier (default capacity 50) that
+  overflows to an unbounded persistent cold tier, governed by an exactly-once
+  triage invariant. Each input item is triaged (classified into a type and
+  priority) at most once at intake; the triage result is persisted with the item
+  and migrates across every memory-to-disk transition and process restart, so
+  buffering a burst incurs no additional classification (LLM) cost. Dequeue is
+  memory-first to exploit context warmth. The technique bounds total triage
+  invocations to the number of distinct items rather than the number of queue
+  transitions or the arrival rate, absorbing input bursts without proportional
+  LLM spend. Published to establish prior art and keep the technique freely
+  practiceable.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-06-25"
+license: AGPL-3.0-or-later
+keywords:
+  - defensive-publication
+  - prior-art
+  - ai-agents
+  - llm
+  - queueing
+  - workload-management
+  - amortized-triage
